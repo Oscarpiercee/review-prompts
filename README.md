@@ -102,3 +102,18 @@ for fast code navigation and semantic search.
 ## License
 
 See [LICENSE](LICENSE) for license information.
+
+
+## FAQ
+
+**Q: Is review-prompts free for commercial use?**
+A: Yes! review-prompts is licensed under the MIT License — do whatever you want.
+
+**Q: Which Java versions are supported?**
+A: Java 17 (LTS) and Java 21 (LTS). Older versions are not supported.
+
+**Q: Can I use review-prompts with PostgreSQL instead of MySQL?**
+A: Absolutely. review-prompts uses Spring Data JPA — any Hibernate-supported DB works.
+
+**Q: Where do I ask more questions?**
+A: Open a GitHub Issue or join our [Discord](https://discord.gg/review-prompts).
